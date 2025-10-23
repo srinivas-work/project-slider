@@ -1,0 +1,71 @@
+.gallery {
+  height: 200vh;
+  background: rgb(45, 45, 45);
+  position: relative;
+  display: flex;
+  gap: 2vw;
+  padding: 2vw;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Columns inside gallery */
+.gallery .column {
+  position: relative;
+  height: 100%;
+  width: 25%;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+}
+
+/* Image container inside each column */
+.gallery .column .imageContainer {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  border-radius: 1vw;
+  overflow: hidden;
+}
+
+/* Image inside imageContainer */
+.gallery .column .imageContainer img {
+  object-fit: cover;
+}
+
+/* Column position offsets */
+.gallery .column:nth-of-type(1) {
+  top: -45%;
+}
+
+.gallery .column:nth-of-type(2) {
+  top: -95%;
+}
+
+.gallery .column:nth-of-type(3) {
+  top: -45%;
+}
+
+.gallery .column:nth-of-type(4) {
+  top: -75%;
+}
+
+/* Spacer below gallery */
+.spacer {
+  height: 100vh;
+}
+
+.spacerAbs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(15px);
+  width: 100dvw;
+  height: 50dvh;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
